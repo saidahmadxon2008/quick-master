@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#ff6a00" />
+    <link rel="apple-touch-icon" href="icons/icon-192.png" />
+    
+    <!-- Service Worker registratsiyasi -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('/service-worker.js').then(function () {
+            console.log('Service Worker ro‘yxatdan o‘tdi!');
+          });
+        });
+      }
+    </script>
+</head>
+    
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quiz Master</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="menu-container">
+    <h1>🎮 Quiz Master</h1>
+    <p>Tilni tanlang / Select language / Выберите язык:</p>
+    <select id="language">
+      <option value="uz">O'zbekcha</option>
+      <option value="ru">Русский</option>
+      <option value="en">English</option>
+    </select>
+
+    <div class="game-modes">
+      <button onclick="startGame('quiz')">🧠 Quiz Rejimi</button>
+      <button onclick="startGame('puzzle')">🧩 Puzzle Rejimi</button>
+      <button onclick="startGame('tetris')">🧱 Tetris Rejimi</button>
+    </div>
+  </div>
+
+  <script>
+    function startGame(mode) {
+      const lang = document.getElementById('language').value;
+      if (mode === 'quiz') {
+        window.location.href = `quiz.html?lang=${lang}`;
+      } else if (mode === 'puzzle') {
+        window.location.href = `puzzle.html?lang=${lang}`;
+      } else if (mode === 'tetris') {
+        window.location.href = `tetris.html?lang=${lang}`;
+      }
+    }
+  </script>
+</body>
+</html>

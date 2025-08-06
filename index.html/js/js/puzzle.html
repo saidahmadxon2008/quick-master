@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Puzzle O‘yini</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    #puzzle-board {
+      display: grid;
+      grid-template-columns: repeat(3, 100px);
+      grid-template-rows: repeat(3, 100px);
+      gap: 2px;
+      margin: 20px auto;
+    }
+    .tile {
+      width: 100px;
+      height: 100px;
+      background-size: 300px 300px;
+      cursor: pointer;
+    }
+    #img-select {
+      margin-bottom: 15px;
+    }
+  </style>
+</head>
+<body>
+  <div class="menu-container">
+    <h1>Puzzle O‘yini</h1>
+    <select id="img-select">
+      <option value="nature">🌲 Tabiat</option>
+      <option value="animals">🐯 Hayvonlar</option>
+      <option value="people">👨‍👩‍👧 Odamlar</option>
+    </select>
+    <button onclick="startPuzzle()">Boshlash</button>
+    <div id="puzzle-board"></div>
+    <p id="puzzle-status"></p>
+  </div>
+
+  <script src="js/puzzle.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+/* Umumiy sozlamalar */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1e1e2f, #3e3e5a);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  /* Menyu konteyner */
+  .menu-container {
+    background: #292947;
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+  }
+  
+  /* Sarlavha */
+  .menu-container h1 {
+    font-size: 2em;
+    margin-bottom: 10px;
+  }
+  
+  /* Til tanlash */
+  .menu-container select {
+    padding: 10px;
+    margin-bottom: 20px;
+    font-size: 1em;
+    border-radius: 5px;
+    border: none;
+    background: #fff;
+    color: #333;
+  }
+  
+  /* Rejim tugmalari */
+  .game-modes button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    background: #ff6a00;
+    color: white;
+    font-size: 1.1em;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .game-modes button:hover {
+    background: #ff8500;
+  }
+  
+  /* Responsivlik */
+  @media (max-width: 500px) {
+    .menu-container {
+      padding: 20px;
+    }
+  
+    .menu-container h1 {
+      font-size: 1.5em;
+    }
+  
+    .game-modes button {
+      padding: 12px;
+      font-size: 1em;
+    }
+  }
+  
